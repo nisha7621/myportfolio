@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Personal Portfolio</title>
+
+<style>
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+nav {
+    background: #172554;
+    color: white;
+    padding: 15px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+nav h2 {
+    color: #38bdf8;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* HOME */
+#home {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: #dbeafe;
+    padding: 30px;
+}
+
+#home h1 {
+    font-size: 42px;
+    color: #172554;
+}
+
+#home span {
+    color: #0284c7;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #0284c7;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+/* COMMON SECTIONS */
+section {
+    padding: 60px 10%;
+}
+
+section h2 {
+    text-align: center;
+    color: #172554;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+/* ABOUT */
+#about p {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+}
+
+/* PROJECTS */
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.project-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #0001;
+    text-align: center;
+}
+
+.project-card h3 {
+    color: #0284c7;
+    margin-bottom: 10px;
+}
+
+/* SKILLS */
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.skill {
+    background: #172554;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 20px;
+}
+
+/* CONTACT */
+#contact {
+    text-align: center;
+}
+
+#contact input,
+#contact textarea {
+    width: 100%;
+    max-width: 500px;
+    padding: 12px;
+    margin: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#contact button {
+    font-size: 16px;
+}
+
+/* FOOTER */
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #home h1 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 40px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h2>My Portfolio</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+    <h1>Hello, I'm <span>Your Name</span></h1>
+    <h3>Full Stack Development Intern</h3>
+    <p>Welcome to my personal portfolio website!</p>
+    <a href="#about" class="btn">Know More</a>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Hello! I am a passionate beginner web developer.
+        I enjoy learning HTML, CSS and JavaScript.
+        My goal is to build creative, responsive and
+        user-friendly websites.
+    </p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>A responsive personal portfolio using HTML and CSS.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Calculator</h3>
+            <p>A basic calculator created using JavaScript.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>To-Do List</h3>
+            <p>A simple task management application.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2>My Skills</h2>
+
+    <div class="skills-container">
+        <div class="skill">HTML5</div>
+        <div class="skill">CSS3</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Flexbox</div>
+        <div class="skill">CSS Grid</div>
+        <div class="skill">GitHub</div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+        <input type="text" id="name"
+        placeholder="Your Name" required><br>
+
+        <input type="email" id="email"
+        placeholder="Your Email" required><br>
+
+        <textarea id="message"
+        placeholder="Your Message" rows="5" required></textarea><br>
+
+        <button type="submit" class="btn">Send Message</button>
+    </form>
+
+    <p id="response"></p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Your Name | My Portfolio</p>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+
+document.getElementById("contactForm")
+.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    let name = document.getElementById("name").value;
+
+    document.getElementById("response").innerText =
+        "Thank you, " + name + "! Your message is ready.";
+
+    document.getElementById("contactForm").reset();
+
+});
+
+</script>
+
+</body>
+</html>
